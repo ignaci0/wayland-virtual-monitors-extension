@@ -1,0 +1,19 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.wayland-virtual-monitors" path="/org/gnome/shell/extensions/wayland-virtual-monitors/">
+    <key name="vmonctl" type="s">
+      <default>'vmonctl'</default>
+      <summary>vmonctl command</summary>
+      <description>The vmonctl executable used to list and switch layouts. A bare name is looked up on PATH; use an absolute path if vmonctl is not on PATH.</description>
+    </key>
+    <key name="socket" type="s">
+      <default>''</default>
+      <summary>Presenter socket</summary>
+      <description>Path passed to vmonctl as --socket. Leave empty to use the vmonctl default socket (/run/vmon/presenter.sock).</description>
+    </key>
+    <key name="refresh-on-open" type="b">
+      <default>true</default>
+      <summary>Refresh layout list when the menu opens</summary>
+      <description>Query vmonctl for the current layout list each time the panel menu is opened, so layouts added or reordered in vmon-gui appear without restarting the shell.</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,12 @@
+{
+  "name": "Wayland Virtual Monitors",
+  "description": "Switch virtual monitor layout profiles from the top panel",
+  "uuid": "wayland-virtual-monitors@ignaci0",
+  "gettext-domain": "wayland-virtual-monitors@ignaci0",
+  "settings-schema": "org.gnome.shell.extensions.wayland-virtual-monitors",
+  "url": "https://github.com/ignaci0/wayland-virtual-monitors",
+  "version-name": "1.0",
+  "shell-version": [
+    "51"
+  ]
+}
